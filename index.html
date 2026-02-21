@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <section class="hero"  id="inicio">
+        <div class="background_img"></div>
+   
+    <!------------HEADER-------------->
+        <header class="header">
+            <div class="tittle_header">
+                <span class="material-symbols-outlined">local_cafe</span>
+                <span class="sub_tittle">Brew Haven</span>
+            </div>
+            <div class="menu_header">
+                <label for="dark" class="label_header">
+                    <input type="checkbox" id="dark">
+                    <span class="material-symbols-outlined dark--mode">dark_mode</span>
+                </label>
+                <button class="button_menu" aria-label="abrir menú">
+                    <span class="material-symbols-outlined icon-menu">menu</span>
+                </button>
+                <dialog id="menu">
+                        <nav class="navbar_header">
+                            <a href="#inicio" class="a_header a_link_header">Inicio</a>
+                            <a href="#venir_menu" class="a_header a_link_header">Menu</a>
+                            <a href="#sobre" class="a_header a_link_header">Sobre</a>
+                            <a href="#ubicacion" class="a_header a_link_header">Ubicacion</a>
+                            <a href="#contacto" class="a_header a_link_header">Contacto</a>
+                            <a class="reserva_menu a_link_header" href="#contacto">Reservar Mesa</a>
+                        </nav>
+                </dialog>
+            </div>
+        </header>
+        <!------------HEADER END-------------->
+        <!------------MAIN-------------->
+        <main class="main">
+            <h1>Descubre el Sabor Perfecto</h1>
+            <p class="out-text">Cafés artesanales, ambiente acogedor. Reserva ahora.</p>
+            <div class="buttons_main">
+                <a class="main_button ver--menu" href="#venir_menu">Ver Menú</a>
+                <a class="main_button reserva" href="#contacto">Reservar</a>
+            </div>
+            <a href="#venir_menu" class="a_main"><span class="material-symbols-outlined arrow--bot">expand_more</span>
+        </main></a>
+            
+    </section>
+        <!------------MAIN END-------------->
+
+    <!------------NAVBAR PRODUCTOS-------------->
+
+    <nav class="navbar_products" id="venir_menu">
+        <h1 class="color-text">Nuestro Menú Destacado</h1>
+        <p class="out-text">seleccionamos los mejores granos y preparamos cada bebida con pasioón</p>
+        <ul class="ul_products">
+            <li class="li_products cambia" data-filter="todos"><span class="material-symbols-outlined">restaurant_menu</span> <a class="a_products">Todos</a></li>
+            <li class="li_products" data-filter="cafe"><span class="material-symbols-outlined">coffee</span> <a class="a_products">Cafés</a></li>
+            <li class="li_products" data-filter="postre"><span class="material-symbols-outlined">cake</span> <a class="a_products">Postres</a></li>
+            <li class="li_products" data-filter="vegano"><span class="material-symbols-outlined">spa</span> <a class="a_products">Veganos</a></li>
+        </ul>
+        <div class="article_container">
+            <article class="article_box right" data-category="cafe">
+                <div class="img_article">
+                    <img src="cafe.avif" alt="coffe" class="img_products">
+                </div>
+                <div class="article_letters">
+                    <span class="sub_tittle">Espresso Intenso</span>
+                    <p class="fs-text">Shot doble de nuestro blend premium tostado artesanalmente</p>
+                    <p class="fs-ingredientes ingredientes"> <span class=" ingredientes--tittle">Ingredientes:</span> Espresso, leche entera, espuma </p>
+                </div>
+            </article>
+            <article class="article_box brownie left" data-category="postre">
+                <div class="img_article">
+                    <img src="brownie.avif" alt="brownie" class="img_products">
+                </div>
+                <div class="article_letters">
+                    <span class="sub_tittle">Pastel especial</span>
+                    <p class="fs-text">Disfruta todo tipo de sabores en nuestra cafeteria</p>
+                    <p class="fs-ingredientes ingredientes"> <span class=" ingredientes--tittle">Ingredientes:</span> Chocolate, azucar, harina</p>
+                </div>
+            </article>
+            <article class="article_box cappuchino right" data-category="cafe">
+                <div class="img_article">
+                    <img src="cappuchino.avif" alt="cappuchino" class="img_products">
+                </div>
+                <div class="article_letters">
+                    <span class="sub_tittle">Cappuccino Perfecto</span>
+                    <p class="fs-text">Equilibrio perfecto entre espresso, leche y espuma</p>
+                    <p class="fs-ingredientes ingredientes"> <span class=" ingredientes--tittle">Ingredientes:</span> Equilibrio perfecto entre espresso, leche y espuma</p>
+                </div>
+            </article>
+            <article class="article_box late left" data-category="cafe">
+                <div class="img_article">
+                    <img src="late-cafe.avif" alt="late coffe" class="img_products">
+                </div>
+                <div class="article_letters">
+                    <span class="sub_tittle">Latte Clásico</span>
+                    <p class="fs-text">Espresso suave con leche vaporizada y espuma cremosa</p>
+                    <p class="fs-ingredientes ingredientes"> <span class=" ingredientes--tittle">Ingredientes:</span> Especial contiene mucha cafeina, cacao y mucho más</p>
+                </div>
+            </article>
+            <article class="article_box vegano right" data-category="vegano">
+                <div class="img_article">
+                    <img src="vegan cafe.avif" alt="vegan coffe" class="img_products">
+                </div>
+                <div class="article_letters">
+                    <span class="sub_tittle">Brownie Vegano</span>
+                    <p class="fs-text">Chocolate intenso sin lácteos ni huevos</p>
+                    <p class="fs-ingredientes ingredientes"> <span class=" ingredientes--tittle">Ingredientes:</span> Frutilla, variedad de frutas rica en proteínas</p>
+                </div>
+            </article>
+        </div>
+    </nav>
+
+    <!------------NAVBAR PRODUCTOS END-------------->
+
+
+    <!-----------ASIDE-------------->
+
+    <aside class="aside" id="sobre">
+        <div class="aside_img right">
+            <img src="cafe receta.avif" alt="cafeteria" class="img_aside">
+            <div class="aside_blur"></div>
+        </div>
+        <div class="aside_content ">
+            <h1 class="color-text">Nuestra Pasión por el Café</h1>
+            <p class="out-text">Desde 2020, seleccionamos granos éticos de las mejores regiones cafetaleras del mundo. Cada taza es preparada con dedicación por nuestros baristas expertos, combinando tradición artesanal con innovación moderna.
+
+            En Brew Haven, no solo servimos café excepcional, creamos experiencias memorables en un ambiente que invita a conectar, trabajar o simplemente disfrutar del momento presente.</p>
+            <div class="aside_information">
+                <span class="material-symbols-outlined">favorite</span>
+                <div class="fundation">
+                    <span class="ingredientes--tittle"><span class="year">2020</span><span> Fundación</span></span>
+                    
+                    <span>Brew Haven nace con la visión de crear un espacio acogedor</span>
+                </div>
+            </div>
+            <div class="aside_information">
+                <span class="material-symbols-outlined">eco</span>
+                <div class="fundation">
+                    <span class="ingredientes--tittle"><span class="year">2022</span><span> Granos Éticos</span></span>
+                    
+                    <span>Implementamos comercio justo y sostenibilidad en toda nuestra cadena</span>
+                </div>
+            </div>
+            <div class="aside_information">
+                <span class="material-symbols-outlined">military_tech</span>
+                <div class="fundation">
+                    <span class="ingredientes--tittle"><span class="year">2026</span><span> Reconocimiento</span></span>
+                    
+                    <span>Premiados como la mejor cafetería boutique local</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+
+    <!-----------ASIDE END-------------->
+
+
+    <!-----------ASIDE SECUNDARIO------------>
+
+    <aside class="aside_secundary">
+        <h1 class="color-text">Lo que Dicen Nuestros Clientes</h1>
+        <p class="out-text">La opinión de nuestra comunidad es lo que más nos impulsa</p>
+    <div class="slider_container">
+        <div class="slider_track">
+
+            <div class="slide">
+                <div class="slide_img">
+                    <img src="perfil 2.avif" alt="autores" class="img_autores">
+                    <div class="slide_autor">
+                        <span>Maria Gonzales</span>
+                        <span class="fs-text">Cliente frecuente</span>
+                    </div>
+                </div>
+                <span class="material-symbols-outlined">star star star star star</span>
+                <p>
+                    Me encantó la tranquilidad del lugar y la calidad del café.
+                    Es perfecto para venir a trabajar o estudiar sin distracciones.
+                    Definitivamente uno de mis lugares favoritos en la ciudad.
+                </p>
+            </div>
+
+            <div class="slide">
+                <div class="slide_img">
+                    <img src="perfil 1.avif" alt="autores" class="img_autores">
+                    <div class="slide_autor">
+                        <span>Carlos Ramirez</span>
+                        <span class="fs-text">Emprendedor</span>
+                    </div>
+                </div>
+                <span class="material-symbols-outlined">star star star star star</span>
+                <p>
+                    El ambiente es muy acogedor y el servicio es excelente.
+                    Probé el cappuccino y estaba increíble.
+                    Se nota el cuidado en cada detalle del local.
+                </p>
+            </div>
+
+            <div class="slide">
+                <div class="slide_img">
+                    <img src="perfil 3.avif" alt="autores" class="img_autores">
+                    <div class="slide_autor">
+                        <span>Ana Martinez</span>
+                        <span class="fs-text">Diseñadora</span>
+                    </div>
+                </div>
+                <span class="material-symbols-outlined">star star star star</span>
+                <p>
+                    Un lugar ideal para reunirse con amigos o simplemente relajarse.
+                    La decoración es hermosa y el aroma a café recién hecho hace que
+                    quieras quedarte más tiempo.
+                </p>
+            </div>
+
+            <div class="slide">
+                <div class="slide_img">
+                    <img src="perfil 4.avif" alt="autores" class="img_autores">
+                    <div class="slide_autor">
+                        <span>Jorge Silva</span>
+                        <span class="fs-text">Emprendedor</span>
+                    </div>
+                </div>
+                <span class="material-symbols-outlined">star star star star star</span>
+                <p>
+                    Muy buena experiencia en general. El café y los postres combinan
+                    perfectamente, y el ambiente es cómodo y moderno.
+                    Totalmente recomendado.
+                </p>
+            </div>
+
+        </div>
+    </div>
+        <button class="next_back">
+            <div class="next" onclick="nextSlider()">&#10094;</div>
+            <div class="back" onclick="prevSlider()">&#10095;</div>
+        </button>
+        <div class="dots-container"></div>
+    </aside>
+
+    <!-----------ASIDE SECUNDARIO END------------>
+
+
+    <!-----------LOCATION------------>
+
+    <div class="location_container" id="ubicacion">
+        <h1 class="color-text">Visítanos</h1>
+        <p>Estamos en el corazón de la ciudad, esperándote con una taza caliente</p>
+        <div class="location_box">
+            <iframe class="location" src="https://www.google.com/maps?q=La%20Paz%20Bolivia&output=embed" loading="lazy">
+            </iframe>
+            <div class="margin_iframe"></div>
+        </div>
+        <div class="address">
+            <span class="icon_address"><span class="material-symbols-outlined">location_on</span>Dirección</span>
+            <div class="address_items">
+                <span>Calle Principal 123 <br>
+                Centro Histórico<br>Ciudad, CP 00000</span>
+                <a href="" class="a_address">Ver en Google Maps →</a>
+            </div>
+            
+                <span class="icon_address"><span class="material-symbols-outlined">schedule</span>Horarios</span>
+            <div class="address_items">
+                <span>Lunes - Viernes: 7:00 AM - 8:00 PM <br>
+                Sábado - Domingo: 8:00 AM - 9:00 PM</span>
+                <a href="" class="a_address" rel="noopener noreferrer" target="_blank">Abierto todos los días</a>
+            </div>
+            
+                <span class="icon_address"><span class="material-symbols-outlined">phone</span>Teléfono</span>
+            <div class="address_items">
+                <span>+591 60689819</span>
+                <a href="https://wa.me/59160689819" class="a_address" rel="noopener noreferrer" target="_blank">whatssap</a>
+            </div>
+                <span class="icon_address"> <span class="material-symbols-outlined">mail</span> Email</span>
+            <div class="address_items">
+                <a href="mailto:chdeyvid21@outlook.com" class="a_address">chdeyvid21@outlook.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-----------LOCATION END------------>
+
+
+    <!-----------FORM------------>
+
+    <form class="form " aria-label="formulario" id="contacto" action="https://formspree.io/f/mqedkera"
+  method="POST">
+        <h1 class="color-text">Contáctanos o Reserva</h1>
+        <p>Completa el formulario y asegura tu mesa en Brew Haven</p>
+        <fieldset class="fieldset right">
+            <legend></legend>
+            <label for="name">
+                Nombre completo
+                <input type="text" name="nombre" placeholder="Nombre" required>
+            </label>
+            <label for="email" >
+                Email
+                <input type="email" name="email" placeholder="ejemplo@gmail.com" required>
+            </label>
+            <div class="fecha_hora">
+                <label for="fecha">
+                    Fecha
+                    <input type="date" name="fecha" class="fecha" required>
+                </label>
+                <label for="hora">
+                    Hora
+                    <input type="time" name="hora" min="8:00" max="19:00" class="hora" required>
+                </label>
+            </div>
+            <span class="mensaje_form">Número de personas</span>
+            <select class="select" required>
+                <option value="1_persona">1 persona</option>
+                <option value="2_persona">2 persona</option>
+                <option value="3_persona">3 persona</option>
+                <option value="4_persona">4 persona</option>
+                <option value="5_persona">5 persona</option>
+                <option value="6_persona">6 persona</option>
+            </select>
+            <div class="recomendaciones">
+                <span class="icon_recomend"><span class="material-symbols-outlined">star</span>Recomendaciones sugeridas</span>
+                <p class="text-hidden">¿No sabes qué pedir? Déjanos sugerirte algo especial</p>
+                <button type="button" class="button_recomend">Recomiendame un café</button>
+            </div>
+            <span class="mensaje_form">Mensaje Adicional (Opcional)</span>
+            <textarea placeholder="Mensaje..." rows="6"></textarea>
+            <button type="submit" class="button_form">Enviar Reserva <span class="material-symbols-outlined">send</span></button>
+        </fieldset>
+    </form>
+
+    <!-----------FORM END------------>
+
+
+    <!-----------FOOTER------------>
+
+    <footer class="footer ">
+        <span class="title_footer"><span class="material-symbols-outlined">local_cafe</span>Brew Haven </span>
+        <span  class="p_footer">Donde cada taza cuenta una historia. Cafés artesanales desde 2020.</span>
+        <nav class="nav_footer">
+            <a href="https://www.facebook.com/profile.php?id=61588217743762" class="a_footer" target="_blank" rel="noopener noreferrer"><span class="fa-brands fa-facebook"></span></a>
+            <a href="https://wa.me/59160689819" class="a_footer" target="_blank" rel="noopener noreferrer"><span class="fa-brands fa-whatsapp"></span></a>
+            <a href="https://www.instagram.com/deyv.idcalle/" class="a_footer" target="_blank" rel="noopener noreferrer"><span class="fa-brands fa-instagram"></span></a>
+        </nav>
+        <div class="derechos_autor">
+            <span class="p_footer">&copy;2026 Brew Haven. Todos los derechos reservados.</span>
+            <span class="p_footer">Hecho con ♥ y mucho café</span>
+        </div>
+    </footer>
+
+
+    <!-----------FOOTER END------------>
+
+
+
+    <script src="code.js"></script>
+
+</body>
+</html>
